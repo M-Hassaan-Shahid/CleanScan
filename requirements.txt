@@ -1,0 +1,14 @@
+fastapi>=0.111
+uvicorn>=0.30
+python-multipart>=0.0.9
+opencv-python-headless>=4.9
+numpy>=1.26
+Pillow>=10.0
+PyMuPDF>=1.24
+easyocr>=1.7
+# torch/torchvision: install the CPU build first to keep the footprint small:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+# Development
+pytest>=8.0
+httpx>=0.27
